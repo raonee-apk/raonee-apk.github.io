@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Pasta de documentos — UaiPlan</title>
+<style>
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; font-family: system-ui, sans-serif; background: #F8FAFC; color: #1A1A2E; text-align: center; padding: 24px; box-sizing: border-box; }
+  @media (prefers-color-scheme: dark) { body { background: #0F172A; color: #F8FAFC; } }
+  .card { max-width: 420px; }
+  h1 { font-size: 1.4rem; margin: 0 0 12px; }
+  p { line-height: 1.5; margin: 0 0 20px; }
+  a.btn { display: inline-block; background: #25D366; color: #fff; text-decoration: none; padding: 12px 22px; border-radius: 999px; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="card">
+  <h1 id="t">📁 Pasta criada!</h1>
+  <p id="m">Sua pasta <b>UaiPlan - Documentos</b> está no seu Google Drive. Te mandei o link no WhatsApp.</p>
+  <a class="btn" href="https://wa.me/5531990175591">Voltar para o WhatsApp</a>
+</div>
+<script>
+  // Mensagem de acordo com o retorno do Google (calendar-oauth → driveCallback).
+  const s = new URLSearchParams(location.search).get('status');
+  const msgs = {
+    negado: ['Tudo bem', 'Você não autorizou o Google Drive, então não criei a pasta. Se mudar de ideia, é só me pedir no WhatsApp.'],
+    expirado: ['Link vencido', 'Esse link já venceu. Me peça de novo no WhatsApp: "criar pasta de documentos".'],
+    permissao: ['Faltou uma permissão', 'Na tela do Google, a opção do Google Drive precisa ficar marcada. Me peça de novo no WhatsApp.'],
+    erro: ['Não deu certo', 'Algo falhou ao criar a pasta. Me peça de novo no WhatsApp em alguns minutos.'],
+  };
+  if (msgs[s]) { document.getElementById('t').textContent = msgs[s][0]; document.getElementById('m').textContent = msgs[s][1]; }
+</script>
+</body>
+</html>
