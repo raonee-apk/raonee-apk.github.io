@@ -1,0 +1,6 @@
+{
+  "version": "1.35.0",
+  "build": 71,
+  "notes": "Proteção extra no login e no cadastro; tela de ponta a ponta nos Android mais antigos",
+  "apk": "https://github.com/raonee-apk/raonee-apk.github.io/releases/latest/download/UaiPlan.apk"
+}
