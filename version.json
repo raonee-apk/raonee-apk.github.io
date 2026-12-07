@@ -1,0 +1,6 @@
+{
+  "version": "1.37.0",
+  "build": 73,
+  "notes": "Widgets na tela inicial: Calendário do mês, Tarefas (marque como feita direto no widget) e Metas (+1 para registrar hoje). Segure na tela inicial › Widgets › UaiPlan.",
+  "apk": "https://github.com/raonee-apk/raonee-apk.github.io/releases/latest/download/UaiPlan.apk"
+}
