@@ -1,0 +1,6 @@
+{
+  "version": "1.37.1",
+  "build": 74,
+  "notes": "Correção: a versão 1.37.0 fechava ao abrir. Inclui os widgets na tela inicial: Calendário, Tarefas e Metas.",
+  "apk": "https://github.com/raonee-apk/raonee-apk.github.io/releases/latest/download/UaiPlan.apk"
+}
